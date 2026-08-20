@@ -1,0 +1,6 @@
+{
+  "name": "Aura Residences - Luxury Boys Living",
+  "description": "A boutique luxury PG and serviced residence platform for students and working professionals featuring room discovery, online booking, visit scheduling, payment management, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
